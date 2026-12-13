@@ -3,7 +3,7 @@
 <br/> <br/> ![GitHub all releases](https://img.shields.io/github/downloads/jossamations/lapisfr/total?color=seagreen) 
 
 ## ⚠️ WARNING (13/12/2026)
-This rig is currently incompatible with Mine-imator 2.1 Pre-Release 1 due to an change made to alpha ordering that seems to break ``.mimodel``s saved as ``.miobject``s that have unique alpha ordering changes applied do not cut into objects like they used to in 2.0.X. I cannot fix this rig until that is fixed, as it hinges mostly on being applied in the Mine-imator side of things. If you apply it within Modelbench, this wont be a problem for you.
+This rig is currently incompatible with Mine-imator 2.1 Pre-Release 1 (#[99](https://github.com/stuffbydavid/Mine-imator/issues/99)) due to an change made to alpha ordering that seems to break ``.mimodel``s saved as ``.miobject``s that have unique alpha ordering changes applied do not cut into objects like they used to in 2.0.X. I cannot fix this rig until that is fixed, as it hinges mostly on being applied in the Mine-imator side of things. If you apply it within Modelbench, this wont be a problem for you.
 
 ## About
 LapisFR is **an Open-Source Mine-imator Facial Rig** started by Jossamations in early 2022.  <br/> *For the Community, by the Community.* <br/>
